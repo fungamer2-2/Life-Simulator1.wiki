@@ -1,4 +1,5 @@
-When you start the game, the player is assigned a random name and gender, and random initial stats.
+When you start the game, the player is assigned a random name and gender, and random initial stats. They will also be assigned parents with random names.
+
 ### Initial values
 Happiness: 50-100 <br/>
 Health: 75-100 <br/>
