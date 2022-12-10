@@ -2,6 +2,8 @@ Actitivies are things that the player can do throughout their life.
 Some activities are only available when the player reaches a certain age.
 Most activities have an effect on the player's stats. The stat effects are usually only applied once a year.
 
+## Standard activities
+
 ### Play with your toys
 Age available: 3 - 12
 
